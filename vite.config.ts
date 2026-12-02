@@ -14,8 +14,7 @@ export default defineConfig(({ command, mode }) => {
   // Lovable Cloud may expose the same browser-safe connection values under
   // their server aliases while creating a hosted preview. Normalize them at
   // build time so the browser bundle never depends on server-only lookups.
-  const publicSupabaseUrl =
-    env["VITE_SUPABASE_URL"] || env["SUPABASE_URL"] || DEFAULT_SUPABASE_URL;
+  const publicSupabaseUrl = env["VITE_SUPABASE_URL"] || env["SUPABASE_URL"] || DEFAULT_SUPABASE_URL;
   const publicSupabaseKey =
     env["VITE_SUPABASE_PUBLISHABLE_KEY"] ||
     env["SUPABASE_PUBLISHABLE_KEY"] ||
